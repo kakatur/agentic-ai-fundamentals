@@ -18,15 +18,15 @@ window.MODULES = [
         thumbnailUrl: "https://i.ytimg.com/vi/W7Hdx057E08/maxresdefault.jpg"
       },
       {
-        title: "Object-Oriented Python: Classes, Inheritance & Pydantic",
-        description: "Master OOP concepts, dataclasses, and Pydantic models essential for agent development.",
-        duration: "4 min",
-        url: "https://www.youtube.com/watch?v=Hd9I2xuPf7Q",
-        thumbnailUrl: "https://i.ytimg.com/vi/Hd9I2xuPf7Q/maxresdefault.jpg"
+        title: "Lists, Dicts, Sets & Tuples: The Backbone of Every AI App",
+        description: "Learn Python lists, dictionaries, sets, and tuples by preparing a chat history for an AI agent. Keep recent messages, count messages by role, and remove duplicate topic tags while preserving order. The example runs locally and does not call an AI model.",
+        duration: "8 min",
+        url: "https://www.youtube.com/watch?v=MKu9tl8fVRs",
+        thumbnailUrl: "https://i.ytimg.com/vi/MKu9tl8fVRs/maxresdefault.jpg"
       },
       {
-        title: "Python Data Structures Deep Dive",
-        description: "Comprehensive guide to lists, tuples, sets, dicts, and collections module for efficient data handling.",
+        title: "Python Classes and Pydantic: Validate AI Application Data",
+        description: "Learn how Python type hints, dataclasses, and Pydantic models handle incoming AI application data. Compare runtime behavior and validate a search request with a runnable example.",
         duration: "4 min",
         url: "https://www.youtube.com/watch?v=hzmzhOsLHA0",
         thumbnailUrl: "https://i.ytimg.com/vi/hzmzhOsLHA0/maxresdefault.jpg"

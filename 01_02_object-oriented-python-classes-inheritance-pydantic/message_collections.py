@@ -1,4 +1,4 @@
-"""Use Python collections to prepare conversation history and sources."""
+"""Use Python collections to prepare conversation history and topic tags."""
 
 
 def latest_messages(messages: list[dict], limit: int = 3) -> list[dict]:
@@ -8,14 +8,14 @@ def latest_messages(messages: list[dict], limit: int = 3) -> list[dict]:
     return messages[-limit:]
 
 
-def sources_in_order(source_ids: list[str]) -> list[str]:
-    """Remove duplicate IDs while retaining first-seen order."""
+def topic_tags_in_order(topic_tags: list[str]) -> list[str]:
+    """Remove duplicate tags while retaining first-seen order."""
     seen = set()
     unique = []
-    for source_id in source_ids:
-        if source_id not in seen:
-            seen.add(source_id)
-            unique.append(source_id)
+    for tag in topic_tags:
+        if tag not in seen:
+            seen.add(tag)
+            unique.append(tag)
     return unique
 
 
