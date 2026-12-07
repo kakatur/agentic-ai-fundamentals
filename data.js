@@ -399,8 +399,8 @@ window.MODULES = [
         title: "08.01 - Context Windows and Token Budgets",
         description: "Budget prompt space, protect critical context, and avoid losing important facts in long inputs.",
         duration: "5 min",
-        url: "https://www.youtube.com/watch?v=oxoaACfCfG4",
-        thumbnailUrl: "https://i.ytimg.com/vi/oxoaACfCfG4/maxresdefault.jpg"
+        url: "https://www.youtube.com/watch?v=w8V4x3CPeQE",
+        thumbnailUrl: "https://i.ytimg.com/vi/w8V4x3CPeQE/maxresdefault.jpg"
       },
       {
         title: "08.02 - Prompt Boundaries: Instructions, Context, and User Input",
