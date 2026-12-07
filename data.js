@@ -393,7 +393,6 @@ window.MODULES = [
     color: "cyan",
     videoCount: 8,
     description: "Design context windows, memory layers, compression, caching, and privacy controls for reliable agents.",
-    playlistUrl: "https://www.youtube.com/playlist?list=PLCGcx-QjmAI8",
     videos: [
       {
         title: "08.01 - Context Windows and Token Budgets",
