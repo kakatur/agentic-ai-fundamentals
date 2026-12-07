@@ -21,8 +21,8 @@ window.MODULES = [
         title: "Lists, Dicts, Sets & Tuples: The Backbone of Every AI App",
         description: "Learn Python lists, dictionaries, sets, and tuples by preparing a chat history for an AI agent. Keep recent messages, count messages by role, and remove duplicate topic tags while preserving order. The example runs locally and does not call an AI model.",
         duration: "8 min",
-        url: "https://www.youtube.com/watch?v=MKu9tl8fVRs",
-        thumbnailUrl: "https://i.ytimg.com/vi/MKu9tl8fVRs/maxresdefault.jpg"
+        url: "https://www.youtube.com/watch?v=9OPSphOKiVc",
+        thumbnailUrl: "https://i.ytimg.com/vi/9OPSphOKiVc/maxresdefault.jpg"
       },
       {
         title: "Python Classes and Pydantic: Validate AI Application Data",
