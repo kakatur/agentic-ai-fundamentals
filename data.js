@@ -25,8 +25,8 @@ window.MODULES = [
         thumbnailUrl: "https://i.ytimg.com/vi/9OPSphOKiVc/maxresdefault.jpg"
       },
       {
-        title: "Python Classes and Pydantic: Validate AI Application Data",
-        description: "Learn how Python type hints, dataclasses, and Pydantic models handle incoming AI application data. Compare runtime behavior and validate a search request with a runnable example.",
+        title: "Pydantic in 12 Minutes: Structure and Validate LLM Tool Calls",
+        description: "Learn Pydantic feature by feature with one LLM tool call: models, field constraints, lax and strict mode, custom validators, error reports, JSON parsing, JSON Schema, and serialization. Then see where a dataclass fits.",
         duration: "4 min",
         url: "https://www.youtube.com/watch?v=hzmzhOsLHA0",
         thumbnailUrl: "https://i.ytimg.com/vi/hzmzhOsLHA0/maxresdefault.jpg"
