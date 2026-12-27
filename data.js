@@ -27,9 +27,9 @@ window.MODULES = [
       {
         title: "Pydantic in 12 Minutes: Structure and Validate LLM Tool Calls",
         description: "Learn Pydantic feature by feature with one LLM tool call: models, field constraints, lax and strict mode, custom validators, error reports, JSON parsing, JSON Schema, and serialization. Then see where a dataclass fits.",
-        duration: "4 min",
-        url: "https://www.youtube.com/watch?v=hzmzhOsLHA0",
-        thumbnailUrl: "https://i.ytimg.com/vi/hzmzhOsLHA0/maxresdefault.jpg"
+        duration: "12 min",
+        url: "https://www.youtube.com/watch?v=g1VBi9XiJnQ",
+        thumbnailUrl: "https://i.ytimg.com/vi/g1VBi9XiJnQ/maxresdefault.jpg"
       },
       {
         title: "Error Handling & File I/O in Python",
